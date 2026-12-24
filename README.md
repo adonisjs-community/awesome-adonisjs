@@ -76,6 +76,7 @@ _We would like to thank [Zura Gabievi](https://github.com/zgabievi) for maintain
 - [AdonisJS Ally Patreon](https://github.com/ThibaultPointurier/ally-patreon) - A Patreon driver for AdonisJS Ally
 - [AdonisJS Mercure](https://github.com/mdsiha/adonis-mercure) - Mercure Hub integration for AdonisJS v6 — real-time updates via Server-Sent Events (SSE)
 - [Adonis Impersonate](https://github.com/devnymous/adonis-impersonate) - User impersonation for AdonisJS v6, inspired by Laravel's lab404/laravel-impersonate
+- [Plandalf for AdonisJS](https://github.com/plandalf/adonis-plandalf) - Edge components for a buy button, an inline checkout and a deadline timer, for AdonisJS v7
 
 ## Articles, tutorials, and blog posts
 
